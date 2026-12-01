@@ -1,6 +1,6 @@
 # Attributable fractions of drug-label side effects from placebo-controlled trials
 
-Analysis code for the manuscript *"Trial-validated hierarchical modelling shows most labelled side effects are largely not caused by the drug"* (submitted to *Nature Communications*).
+Companion analysis code and `afstd` reference implementation for the medRxiv preprint (*Placebo-Adjusted Frequencies of Nonserious Adverse Reactions Listed on US Prescription Drug Labels*, https://doi.org/10.64898/2026.10.13.26365380).
 
 The code estimates, for every drug–side-effect pair with placebo-controlled evidence on ClinicalTrials.gov, the
 attributable fraction (the share of reports on the drug that would not have occurred on placebo) with a hierarchical
